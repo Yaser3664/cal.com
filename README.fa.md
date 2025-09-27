@@ -1,4 +1,6 @@
-# Cal.com (قبلاً Calendso)
+سلام! این ترجمه کامل README به زبان فارسی (fa) هست. برای کاربران ایرانی و فارسی‌زبانان مفید خواهد بود.
+
+#i18n #translation #persian #farsi# Cal.com (قبلاً Calendso)
 
 جانشین اوپن‌سورس Calendly.
 
